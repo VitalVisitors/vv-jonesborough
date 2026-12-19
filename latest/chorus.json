@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-19",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "Carolina Wren",
+  "Carolina Wren",
+  "White-breasted Nuthatch",
+  "American Crow",
+  "American Crow",
+  "White-breasted Nuthatch",
+  "Dark-eyed Junco"
+ ],
+ "clips": [
+  "2026/12/thryothorus_ludovicianus_83p_20261219T071553Z.m4a",
+  "2026/12/thryothorus_ludovicianus_97p_20261219T072325Z.m4a",
+  "2026/12/sitta_carolinensis_93p_20261219T075747Z.m4a",
+  "2026/12/corvus_brachyrhynchos_84p_20261219T081414Z.m4a",
+  "2026/12/corvus_brachyrhynchos_86p_20261219T082247Z.m4a",
+  "2026/12/sitta_carolinensis_91p_20261219T075822Z.m4a",
+  "2026/12/junco_hyemalis_76p_20261219T091624Z.m4a"
+ ]
+}
