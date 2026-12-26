@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-26",
+ "updated": "2026-12-26T14:07:05",
+ "species": [
+  {
+   "name": "White-breasted Nuthatch",
+   "sci": "Sitta carolinensis",
+   "count": 21,
+   "first": "08:18",
+   "times": [
+    "08:18",
+    "08:19",
+    "08:20",
+    "08:26",
+    "08:27",
+    "08:28",
+    "08:30",
+    "08:31",
+    "08:32",
+    "08:33",
+    "09:05",
+    "09:06",
+    "12:58"
+   ],
+   "best": [
+    [
+     8,
+     10
+    ]
+   ],
+   "slug": "white-breasted-nuthatch",
+   "art": "birds/white-breasted-nuthatch.webp"
+  },
+  {
+   "name": "Carolina Wren",
+   "sci": "Thryothorus ludovicianus",
+   "count": 12,
+   "first": "07:21",
+   "times": [
+    "07:21",
+    "07:22",
+    "07:23",
+    "07:24",
+    "07:25",
+    "13:26"
+   ],
+   "best": [
+    [
+     7,
+     8
+    ]
+   ],
+   "slug": "carolina-wren",
+   "art": "birds/carolina-wren.webp"
+  },
+  {
+   "name": "Gadwall",
+   "sci": "Mareca strepera",
+   "count": 3,
+   "first": "08:26",
+   "times": [
+    "08:26",
+    "08:32",
+    "09:05"
+   ],
+   "best": [
+    [
+     9,
+     11
+    ]
+   ],
+   "slug": "gadwall"
+  },
+  {
+   "name": "Northern Cardinal",
+   "sci": "Cardinalis cardinalis",
+   "count": 2,
+   "first": "07:52",
+   "times": [
+    "07:52",
+    "07:53"
+   ],
+   "best": [
+    [
+     13,
+     14
+    ]
+   ],
+   "slug": "northern-cardinal",
+   "art": "birds/northern-cardinal.webp"
+  },
+  {
+   "name": "Eastern Bluebird",
+   "sci": "Sialia sialis",
+   "count": 2,
+   "first": "10:46",
+   "times": [
+    "10:46"
+   ],
+   "best": [
+    [
+     9,
+     11
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "slug": "eastern-bluebird",
+   "art": "birds/eastern-bluebird.webp"
+  },
+  {
+   "name": "American Crow",
+   "sci": "Corvus brachyrhynchos",
+   "count": 2,
+   "first": "07:20",
+   "times": [
+    "07:20",
+    "07:24"
+   ],
+   "best": [
+    [
+     7,
+     8
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "slug": "american-crow",
+   "art": "birds/american-crow.webp"
+  },
+  {
+   "name": "White-throated Sparrow",
+   "sci": "Zonotrichia albicollis",
+   "count": 1,
+   "first": "07:14",
+   "times": [
+    "07:14"
+   ],
+   "best": [
+    [
+     7,
+     8
+    ]
+   ],
+   "slug": "white-throated-sparrow",
+   "art": "birds/white-throated-sparrow.webp"
+  },
+  {
+   "name": "Black-crowned Night-Heron",
+   "sci": "Nycticorax nycticorax",
+   "count": 1,
+   "first": "12:01",
+   "times": [
+    "12:01"
+   ],
+   "best": [
+    [
+     7,
+     9
+    ],
+    [
+     11,
+     14
+    ]
+   ],
+   "slug": "black-crowned-night-heron",
+   "art": "birds/black-crowned-night-heron.webp"
+  },
+  {
+   "name": "Bald Eagle",
+   "sci": "Haliaeetus leucocephalus",
+   "count": 1,
+   "first": "10:46",
+   "times": [
+    "10:46"
+   ],
+   "best": [
+    [
+     10,
+     11
+    ]
+   ],
+   "slug": "bald-eagle"
+  }
+ ],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  16,
+  19,
+  4,
+  3,
+  0,
+  2,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "outside": {
+  "since": "2026-12-23",
+  "hours": {
+   "7": [
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 4,
+     "count": 15,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 3,
+     "count": 7,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 11,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 2,
+     "art": "birds/northern-cardinal.webp"
+    },
+    {
+     "name": "Black-crowned Night-Heron",
+     "slug": "black-crowned-night-heron",
+     "days": 1,
+     "count": 1,
+     "art": "birds/black-crowned-night-heron.webp"
+    },
+    {
+     "name": "Common Loon",
+     "slug": "common-loon",
+     "days": 1,
+     "count": 1,
+     "art": "birds/common-loon.webp"
+    }
+   ],
+   "8": [
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 2,
+     "count": 18,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 2,
+     "count": 3,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Gadwall",
+     "slug": "gadwall",
+     "days": 1,
+     "count": 2
+    }
+   ],
+   "9": [
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 4,
+     "count": 9,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Eastern Bluebird",
+     "slug": "eastern-bluebird",
+     "days": 1,
+     "count": 2,
+     "art": "birds/eastern-bluebird.webp"
+    },
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Carolina Chickadee",
+     "slug": "carolina-chickadee",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-chickadee.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Dark-eyed Junco",
+     "slug": "dark-eyed-junco",
+     "days": 1,
+     "count": 1,
+     "art": "birds/dark-eyed-junco.webp"
+    },
+    {
+     "name": "Gadwall",
+     "slug": "gadwall",
+     "days": 1,
+     "count": 1
+    }
+   ],
+   "10": [
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 7,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Eastern Bluebird",
+     "slug": "eastern-bluebird",
+     "days": 1,
+     "count": 2,
+     "art": "birds/eastern-bluebird.webp"
+    },
+    {
+     "name": "Common Raven",
+     "slug": "common-raven",
+     "days": 1,
+     "count": 1,
+     "art": "birds/common-raven.webp"
+    }
+   ],
+   "11": [
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 3,
+     "count": 10,
+     "art": "birds/white-breasted-nuthatch.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 3,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Black-crowned Night-Heron",
+     "slug": "black-crowned-night-heron",
+     "days": 1,
+     "count": 1,
+     "art": "birds/black-crowned-night-heron.webp"
+    },
+    {
+     "name": "Dark-eyed Junco",
+     "slug": "dark-eyed-junco",
+     "days": 1,
+     "count": 1,
+     "art": "birds/dark-eyed-junco.webp"
+    }
+   ],
+   "12": [
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 2,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Common Loon",
+     "slug": "common-loon",
+     "days": 1,
+     "count": 2,
+     "art": "birds/common-loon.webp"
+    },
+    {
+     "name": "Black-crowned Night-Heron",
+     "slug": "black-crowned-night-heron",
+     "days": 1,
+     "count": 1,
+     "art": "birds/black-crowned-night-heron.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 1,
+     "art": "birds/northern-cardinal.webp"
+    },
+    {
+     "name": "White-breasted Nuthatch",
+     "slug": "white-breasted-nuthatch",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-breasted-nuthatch.webp"
+    }
+   ],
+   "13": [
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 2,
+     "count": 20,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Common Raven",
+     "slug": "common-raven",
+     "days": 1,
+     "count": 1,
+     "art": "birds/common-raven.webp"
+    }
+   ],
+   "15": [
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 2,
+     "count": 2,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 3,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Carolina Chickadee",
+     "slug": "carolina-chickadee",
+     "days": 1,
+     "count": 2,
+     "art": "birds/carolina-chickadee.webp"
+    },
+    {
+     "name": "Black-crowned Night-Heron",
+     "slug": "black-crowned-night-heron",
+     "days": 1,
+     "count": 1,
+     "art": "birds/black-crowned-night-heron.webp"
+    },
+    {
+     "name": "Dark-eyed Junco",
+     "slug": "dark-eyed-junco",
+     "days": 1,
+     "count": 1,
+     "art": "birds/dark-eyed-junco.webp"
+    },
+    {
+     "name": "Eastern Bluebird",
+     "slug": "eastern-bluebird",
+     "days": 1,
+     "count": 1,
+     "art": "birds/eastern-bluebird.webp"
+    },
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 1,
+     "art": "birds/northern-cardinal.webp"
+    }
+   ],
+   "0": [
+    {
+     "name": "Common Loon",
+     "slug": "common-loon",
+     "days": 2,
+     "count": 2,
+     "art": "birds/common-loon.webp"
+    }
+   ],
+   "5": [
+    {
+     "name": "Eastern Screech-Owl",
+     "slug": "eastern-screech-owl",
+     "days": 1,
+     "count": 2,
+     "art": "birds/eastern-screech-owl.webp"
+    },
+    {
+     "name": "Common Loon",
+     "slug": "common-loon",
+     "days": 1,
+     "count": 1,
+     "art": "birds/common-loon.webp"
+    }
+   ],
+   "14": [
+    {
+     "name": "Common Loon",
+     "slug": "common-loon",
+     "days": 2,
+     "count": 2,
+     "art": "birds/common-loon.webp"
+    },
+    {
+     "name": "Common Raven",
+     "slug": "common-raven",
+     "days": 1,
+     "count": 1,
+     "art": "birds/common-raven.webp"
+    }
+   ],
+   "21": [
+    {
+     "name": "Common Raven",
+     "slug": "common-raven",
+     "days": 1,
+     "count": 1,
+     "art": "birds/common-raven.webp"
+    }
+   ],
+   "4": [
+    {
+     "name": "Eastern Screech-Owl",
+     "slug": "eastern-screech-owl",
+     "days": 1,
+     "count": 1,
+     "art": "birds/eastern-screech-owl.webp"
+    }
+   ],
+   "19": [
+    {
+     "name": "Eastern Screech-Owl",
+     "slug": "eastern-screech-owl",
+     "days": 1,
+     "count": 1,
+     "art": "birds/eastern-screech-owl.webp"
+    }
+   ],
+   "16": [
+    {
+     "name": "Northern Cardinal",
+     "slug": "northern-cardinal",
+     "days": 1,
+     "count": 2,
+     "art": "birds/northern-cardinal.webp"
+    }
+   ]
+  }
+ }
+}
