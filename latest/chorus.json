@@ -1,0 +1,21 @@
+{
+ "date": "2027-01-02",
+ "clip_sec": 3.17,
+ "style": 8,
+ "order": [
+  "Carolina Wren",
+  "American Crow",
+  "American Crow",
+  "American Crow",
+  "American Crow",
+  "American Crow"
+ ],
+ "clips": [
+  "2027/01/thryothorus_ludovicianus_73p_20270102T072856Z.m4a",
+  "2027/01/corvus_brachyrhynchos_87p_20270102T074314Z.m4a",
+  "2027/01/corvus_brachyrhynchos_91p_20270102T090639Z.m4a",
+  "2027/01/corvus_brachyrhynchos_86p_20270102T091757Z.m4a",
+  "2027/01/corvus_brachyrhynchos_82p_20270102T091812Z.m4a",
+  "2027/01/corvus_brachyrhynchos_81p_20270102T091840Z.m4a"
+ ]
+}
